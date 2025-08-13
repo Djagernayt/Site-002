@@ -1,0 +1,7 @@
+Flask==3.0.3
+SQLAlchemy==1.4.22
+psycopg2-binary==2.9.1
+matplotlib==3.9.2
+pandas==2.2.2
+yfinance==0.2.41
+gunicorn==21.2.0

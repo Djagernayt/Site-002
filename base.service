@@ -1,0 +1,11 @@
+[Unit]
+Description=Base Python Script
+
+[Service]
+ExecStart=/usr/bin/python3 /root/analys/python/base.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
